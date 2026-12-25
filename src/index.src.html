@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>ポーズでゲーム2</title>
+<meta name="description" content="カメラに映った自分を見ながら、手と足を動かす体操ゲーム。タッチ・ポーズ・バランス・先生ポーズ・かべよけ・リズム体操・筋トレの7つ。スクワットは、ひざを曲げて腰を下げたときに数えます。">
+<meta property="og:title" content="ポーズでゲーム2">
+<meta property="og:description" content="カメラに映った自分を見ながら、手と足を動かす体操ゲーム。7つのあそびと、動くお手本つき。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sorafjah.github.io/manekko3/ogp.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>/*CSS*/</style>
+</head>
+<body>
+<section id="start" class="screen safe">
+  <header class="head"><h1>ポーズで ゲーム<span>2</span></h1><button class="tbtn" id="btnFull" hidden><ruby>全画面<rt>ぜんがめん</rt></ruby></button><button class="tbtn" id="btnHelp"><ruby>使<rt>つか</rt></ruby>いかた</button><button class="tbtn" id="btnSet"><ruby>設定<rt>せってい</rt></ruby></button></header>
+  <div class="court"><canvas id="hero"></canvas><div class="info"><div id="heroName"></div><p id="heroDesc"></p><button class="go" id="btnGo">はじめる</button></div></div>
+  <div class="side scroll"><p class="lead">ゲームを<ruby>選<rt>えら</rt></ruby>んで「<ruby>設定<rt>せってい</rt></ruby>」を<ruby>押<rt>お</rt></ruby>すと、それぞれのゲームを<ruby>細<rt>こま</rt></ruby>かく<ruby>調整<rt>ちょうせい</rt></ruby>できます。</p><div id="modes"></div><div id="senseiBox" hidden></div></div>
+</section>
+<section id="stage" class="screen" hidden>
+  <video id="vid" playsinline muted autoplay></video><canvas id="cv"></canvas>
+  <div class="hud"><button class="stop" id="btnStop">やめる</button><button class="stop" id="btnShot" hidden>とる</button><div class="pill" id="hudScore" hidden></div><div class="grow"></div><div class="pill" id="hudTime" hidden></div><div class="grow" id="hudGrow2" hidden></div><div class="pill" id="hudScore2" hidden></div></div>
+  <div id="msg" hidden><div class="box"><canvas id="msgPic" hidden></canvas><div id="msgMain"></div><div id="msgSub"></div><div id="msgBar" hidden><i></i></div></div></div>
+</section>
+<section id="result" class="screen safe scroll" hidden><div class="res"><canvas id="resPic"></canvas><div class="r"><h2>おわり！</h2><p id="resPraise"></p><div id="resLbl"></div><div id="resNum"></div><div id="resBoxes"></div><div class="btns"><button class="btn main" id="btnAgain">もういちど</button><button class="btn" id="btnHome">さいしょに もどる</button></div></div></div></section>
+<div class="modal safe" id="setModal" hidden><div class="sheet"><div class="sheet-h"><div class="tabs"><button id="tabMode"></button><button id="tabAll">ぜんぶの ゲーム</button></div><button class="close" id="setClose">とじる</button></div><div class="scroll" id="setBody"></div></div></div>
+<div class="modal safe" id="helpModal" hidden><div class="sheet"><div class="sheet-h"><b style="flex:1;font-size:20px"><ruby>使<rt>つか</rt></ruby>いかた</b><button class="close" id="helpClose">とじる</button></div><canvas id="helpPic"></canvas><div class="help-b scroll"><h2 id="helpTitle"></h2><p id="helpText"></p></div><div class="help-f"><label class="chk"><input type="checkbox" id="helpNever"><span><ruby>次<rt>つぎ</rt></ruby>から <ruby>表示<rt>ひょうじ</rt></ruby>しない</span></label><button class="btn" id="helpPrev"><ruby>前<rt>まえ</rt></ruby>へ</button><button class="btn main" id="helpNext"></button></div></div></div>
+<div id="wait" class="safe scroll" hidden><div class="in"><div class="spin" id="waitSpin"></div><div id="waitMain"></div><div id="waitSub"></div><div class="btns" id="waitBtns" hidden><button class="btn main" id="waitBack">もどる</button><button class="btn" id="waitDemo">カメラなしで <ruby>見<rt>み</rt></ruby>てみる</button></div></div></div>
+<script>
+(function(){
+'use strict';
+/*JS*/
+})();
+</script>
+</body>
+</html>
